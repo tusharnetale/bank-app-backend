@@ -27,7 +27,7 @@ type: Date,
 },
 isVerified:{
     type:Boolean,
-    default : true,
+    default : false,
 },
 
 balance:{
